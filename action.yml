@@ -203,4 +203,4 @@ outputs:
 
 runs:
   using: docker
-  image: 'docker://ghcr.io/step-security/crowdin-github-action:v3.6.0@sha256:86ee5ccad5b71db2c3db36eaa6950cb9c59d0e012c5d4d2a7537636a5d0375ab' # v3.6.0
+  image: 'docker://ghcr.io/step-security/crowdin-github-action:v3.6.1@sha256:97639a1bbcdb6904ef9c7926cd742f376a708a9a08eab9549d9abed0d916663d' # v3.6.1
